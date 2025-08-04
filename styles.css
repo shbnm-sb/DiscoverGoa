@@ -1,0 +1,14 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: Arial, sans-serif; }
+.navbar { display:flex; justify-content:space-between; padding:1rem; background:#0288D1; color:white; }
+.nav-links { list-style:none; display:flex; }
+.nav-links li a { color:white; padding:0 1rem; text-decoration:none; }
+.nav-toggle { display:none; cursor:pointer; }
+header { text-align:center; padding:4rem 1rem; background:#B3E5FC; }
+section { padding:2rem 1rem; }
+.card-container { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1rem; }
+.gallery-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:0.5rem; }
+@media(max-width:768px){
+  .nav-links { flex-direction:column; display:none; }
+  .nav-toggle { display:block; }
+}

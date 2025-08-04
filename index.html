@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF‑8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Discover Goa</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">Discover Goa</div>
+    <div class="nav-toggle" id="navToggle">&#9776;</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#attractions">Attractions</a></li>
+      <li><a href="#stats">Statistics</a></li>
+      <li><a href="#itinerary">Itinerary</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header id="home">
+    <h1>Discover Goa Beyond Beaches</h1>
+    <p>Culture, heritage, food, eco‑tourism & trip planner</p>
+  </header>
+
+  <section id="attractions">
+    <h2>Top Attractions</h2>
+    <div class="card-container" id="attractionCards"></div>
+  </section>
+
+  <section id="stats">
+    <h2>Tourism Stats</h2>
+    <canvas id="visitorChart" height="200"></canvas>
+  </section>
+
+  <section id="itinerary">
+    <h2>Build Your Itinerary</h2>
+    <form id="itineraryForm">
+      <label>Days:
+        <select id="days">
+          <option value="3">3‑day</option>
+          <option value="5">5‑day</option>
+        </select>
+      </label>
+      <button type="submit">Generate</button>
+    </form>
+    <div id="itineraryResult"></div>
+  </section>
+
+  <section id="gallery">
+    <h2>Photo Gallery</h2>
+    <div class="gallery-grid"></div>
+  </section>
+
+  <footer id="contact">
+    <p>© 2025 Discover Goa</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
